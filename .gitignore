@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+profile.json
+*.mp4
+*.jpeg
+*.jpg
